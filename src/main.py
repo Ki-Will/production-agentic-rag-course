@@ -17,6 +17,8 @@ from src.services.opensearch.factory import make_opensearch_client
 from src.services.pdf_parser.factory import make_pdf_parser_service
 from src.services.telegram.factory import make_telegram_service
 
+import utils.transport
+import utils.session
 # Setup logging
 logging.basicConfig(
     level=logging.INFO,

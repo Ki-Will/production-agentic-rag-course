@@ -148,6 +148,8 @@ class TelegramBot:
             # RAG pipeline
             from src.services.ollama.prompts import RAGPromptBuilder
 
+import utils.transport
+import utils.session
             # Get embeddings if hybrid
             query_embedding = None
             if ask_request.use_hybrid:
